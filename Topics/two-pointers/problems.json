@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-11-30T03:38:00.823Z",
+  "updatedAt": "2026-11-30T03:39:47.146Z",
   "problems": [
     {
       "frontendId": "26",
@@ -124,6 +124,26 @@
           "path": "0349-intersection-of-two-arrays/0349-intersection-of-two-arrays.cpp",
           "sha": "10f64c97c83c46b62d57c0013f0f7363ca4980a2",
           "lastSyncedAt": "2026-11-30T03:35:28.182Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2697",
+      "title": "Lexicographically Smallest Palindrome",
+      "slug": "lexicographically-smallest-palindrome",
+      "problemName": "2697-lexicographically-smallest-palindrome",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/lexicographically-smallest-palindrome/",
+      "folderPath": "2697-lexicographically-smallest-palindrome/",
+      "readmePath": "2697-lexicographically-smallest-palindrome/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2697-lexicographically-smallest-palindrome.cpp",
+          "path": "2697-lexicographically-smallest-palindrome/2697-lexicographically-smallest-palindrome.cpp",
+          "sha": "4301bdf204eabfce7a54aca21c099a5ef77b5968",
+          "lastSyncedAt": "2026-11-30T03:39:47.146Z"
         }
       ]
     }
