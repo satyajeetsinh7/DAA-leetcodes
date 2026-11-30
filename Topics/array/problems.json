@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-11-30T03:41:49.913Z",
+  "updatedAt": "2026-11-30T03:42:01.738Z",
   "problems": [
     {
       "frontendId": "26",
@@ -404,6 +404,26 @@
           "path": "3684-maximize-sum-of-at-most-k-distinct-elements/3684-maximize-sum-of-at-most-k-distinct-elements.cpp",
           "sha": "15b047c2552db8f69d817fe92e4cc7257c834168",
           "lastSyncedAt": "2026-11-30T03:41:49.913Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3745",
+      "title": "Maximize Expression of Three Elements",
+      "slug": "maximize-expression-of-three-elements",
+      "problemName": "3745-maximize-expression-of-three-elements",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/maximize-expression-of-three-elements/",
+      "folderPath": "3745-maximize-expression-of-three-elements/",
+      "readmePath": "3745-maximize-expression-of-three-elements/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3745-maximize-expression-of-three-elements.cpp",
+          "path": "3745-maximize-expression-of-three-elements/3745-maximize-expression-of-three-elements.cpp",
+          "sha": "4c7dbe68ae6709be7f7fa27d72a1e46e549e2046",
+          "lastSyncedAt": "2026-11-30T03:42:01.738Z"
         }
       ]
     }
