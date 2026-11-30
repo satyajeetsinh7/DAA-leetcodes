@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-11-30T03:41:36.849Z",
+  "updatedAt": "2026-11-30T03:41:49.913Z",
   "problems": [
     {
       "frontendId": "26",
@@ -384,6 +384,26 @@
           "path": "3633-earliest-finish-time-for-land-and-water-rides-i/3633-earliest-finish-time-for-land-and-water-rides-i.cpp",
           "sha": "73f0d0b1c8b2e06f31eb0ec6aff11a1de2df11f3",
           "lastSyncedAt": "2026-11-30T03:41:36.849Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3684",
+      "title": "Maximize Sum of At Most K Distinct Elements",
+      "slug": "maximize-sum-of-at-most-k-distinct-elements",
+      "problemName": "3684-maximize-sum-of-at-most-k-distinct-elements",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/maximize-sum-of-at-most-k-distinct-elements/",
+      "folderPath": "3684-maximize-sum-of-at-most-k-distinct-elements/",
+      "readmePath": "3684-maximize-sum-of-at-most-k-distinct-elements/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3684-maximize-sum-of-at-most-k-distinct-elements.cpp",
+          "path": "3684-maximize-sum-of-at-most-k-distinct-elements/3684-maximize-sum-of-at-most-k-distinct-elements.cpp",
+          "sha": "15b047c2552db8f69d817fe92e4cc7257c834168",
+          "lastSyncedAt": "2026-11-30T03:41:49.913Z"
         }
       ]
     }
