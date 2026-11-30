@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-11-30T03:38:36.986Z",
+  "updatedAt": "2026-11-30T03:38:43.702Z",
   "problems": [
     {
       "frontendId": "189",
@@ -124,6 +124,26 @@
           "path": "1281-subtract-the-product-and-sum-of-digits-of-an-integer/1281-subtract-the-product-and-sum-of-digits-of-an-integer.cpp",
           "sha": "c6aae76ce595c198359323bffceb749c9f6a519c",
           "lastSyncedAt": "2026-11-30T03:38:36.986Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1323",
+      "title": "Maximum 69 Number",
+      "slug": "maximum-69-number",
+      "problemName": "1323-maximum-69-number",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-69-number/",
+      "folderPath": "1323-maximum-69-number/",
+      "readmePath": "1323-maximum-69-number/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1323-maximum-69-number.cpp",
+          "path": "1323-maximum-69-number/1323-maximum-69-number.cpp",
+          "sha": "363b889fc9832f87f5d5f47522e59c97030928d4",
+          "lastSyncedAt": "2026-11-30T03:38:43.702Z"
         }
       ]
     },
