@@ -5,7 +5,7 @@
     "name": "Divide and Conquer",
     "tagId": "12"
   },
-  "updatedAt": "2026-11-30T03:47:52.245Z",
+  "updatedAt": "2026-11-30T03:48:13.287Z",
   "problems": [
     {
       "frontendId": "169",
@@ -24,6 +24,26 @@
           "path": "0169-majority-element/0169-majority-element.cpp",
           "sha": "9613e26df6faa8bda9c9c1da3ce81582cb98feb1",
           "lastSyncedAt": "2026-11-30T03:35:42.228Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1382",
+      "title": "Balance a Binary Search Tree",
+      "slug": "balance-a-binary-search-tree",
+      "problemName": "1382-balance-a-binary-search-tree",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/balance-a-binary-search-tree/",
+      "folderPath": "1382-balance-a-binary-search-tree/",
+      "readmePath": "1382-balance-a-binary-search-tree/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1382-balance-a-binary-search-tree.cpp",
+          "path": "1382-balance-a-binary-search-tree/1382-balance-a-binary-search-tree.cpp",
+          "sha": "fc171e4ddff1bd794fa49384e519a56e4fec47ab",
+          "lastSyncedAt": "2026-11-30T03:48:13.287Z"
         }
       ]
     },
