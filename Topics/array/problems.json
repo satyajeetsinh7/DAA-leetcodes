@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-11-30T03:45:33.707Z",
+  "updatedAt": "2026-11-30T03:45:52.499Z",
   "problems": [
     {
       "frontendId": "26",
@@ -564,6 +564,26 @@
           "path": "3487-maximum-unique-subarray-sum-after-deletion/3487-maximum-unique-subarray-sum-after-deletion.cpp",
           "sha": "c38fb69f60d2b65d8c0b513f389ec2436f3a9201",
           "lastSyncedAt": "2026-11-30T03:41:12.498Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3537",
+      "title": "Fill a Special Grid",
+      "slug": "fill-a-special-grid",
+      "problemName": "3537-fill-a-special-grid",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/fill-a-special-grid/",
+      "folderPath": "3537-fill-a-special-grid/",
+      "readmePath": "3537-fill-a-special-grid/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3537-fill-a-special-grid.cpp",
+          "path": "3537-fill-a-special-grid/3537-fill-a-special-grid.cpp",
+          "sha": "501221b0d58969029cd0db041fea8f53cd62115a",
+          "lastSyncedAt": "2026-11-30T03:45:52.499Z"
         }
       ]
     },
