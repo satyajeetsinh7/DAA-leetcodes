@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-11-30T03:40:30.265Z",
+  "updatedAt": "2026-11-30T03:40:51.705Z",
   "problems": [
     {
       "frontendId": "125",
@@ -224,6 +224,26 @@
           "path": "3014-minimum-number-of-pushes-to-type-word-i/3014-minimum-number-of-pushes-to-type-word-i.cpp",
           "sha": "4b47f2d1fef1ed7e1eaeebb4c9b4d13c6bf75359",
           "lastSyncedAt": "2026-11-30T03:40:30.265Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3216",
+      "title": "Lexicographically Smallest String After a Swap",
+      "slug": "lexicographically-smallest-string-after-a-swap",
+      "problemName": "3216-lexicographically-smallest-string-after-a-swap",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/lexicographically-smallest-string-after-a-swap/",
+      "folderPath": "3216-lexicographically-smallest-string-after-a-swap/",
+      "readmePath": "3216-lexicographically-smallest-string-after-a-swap/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3216-lexicographically-smallest-string-after-a-swap.cpp",
+          "path": "3216-lexicographically-smallest-string-after-a-swap/3216-lexicographically-smallest-string-after-a-swap.cpp",
+          "sha": "1e3665e9100817169e871fdd6e3b2eefdfb9b6ad",
+          "lastSyncedAt": "2026-11-30T03:40:51.705Z"
         }
       ]
     }
