@@ -5,8 +5,28 @@
     "name": "Sliding Window",
     "tagId": "55821"
   },
-  "updatedAt": "2026-11-30T03:47:31.140Z",
+  "updatedAt": "2026-11-30T03:50:48.524Z",
   "problems": [
+    {
+      "frontendId": "395",
+      "title": "Longest Substring with At Least K Repeating Characters",
+      "slug": "longest-substring-with-at-least-k-repeating-characters",
+      "problemName": "0395-longest-substring-with-at-least-k-repeating-characters",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/longest-substring-with-at-least-k-repeating-characters/",
+      "folderPath": "0395-longest-substring-with-at-least-k-repeating-characters/",
+      "readmePath": "0395-longest-substring-with-at-least-k-repeating-characters/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0395-longest-substring-with-at-least-k-repeating-characters.cpp",
+          "path": "0395-longest-substring-with-at-least-k-repeating-characters/0395-longest-substring-with-at-least-k-repeating-characters.cpp",
+          "sha": "f4a2e5eaaea7a7dee353efe34fe91723fa4065f7",
+          "lastSyncedAt": "2026-11-30T03:50:48.524Z"
+        }
+      ]
+    },
     {
       "frontendId": "1763",
       "title": "Longest Nice Substring",
