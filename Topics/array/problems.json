@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-11-30T03:44:23.755Z",
+  "updatedAt": "2026-11-30T03:44:33.546Z",
   "problems": [
     {
       "frontendId": "26",
@@ -624,6 +624,26 @@
           "path": "3745-maximize-expression-of-three-elements/3745-maximize-expression-of-three-elements.cpp",
           "sha": "4c7dbe68ae6709be7f7fa27d72a1e46e549e2046",
           "lastSyncedAt": "2026-11-30T03:42:01.738Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3759",
+      "title": "Count Elements With at Least K Greater Values",
+      "slug": "count-elements-with-at-least-k-greater-values",
+      "problemName": "3759-count-elements-with-at-least-k-greater-values",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/count-elements-with-at-least-k-greater-values/",
+      "folderPath": "3759-count-elements-with-at-least-k-greater-values/",
+      "readmePath": "3759-count-elements-with-at-least-k-greater-values/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3759-count-elements-with-at-least-k-greater-values.cpp",
+          "path": "3759-count-elements-with-at-least-k-greater-values/3759-count-elements-with-at-least-k-greater-values.cpp",
+          "sha": "cffe50ee851e42cbb84cd5b8ea6c4b6f7e10880a",
+          "lastSyncedAt": "2026-11-30T03:44:33.546Z"
         }
       ]
     }
