@@ -5,8 +5,28 @@
     "name": "Tree",
     "tagId": "20"
   },
-  "updatedAt": "2026-11-30T03:50:09.263Z",
+  "updatedAt": "2026-11-30T03:50:30.615Z",
   "problems": [
+    {
+      "frontendId": "558",
+      "title": "Logical OR of Two Binary Grids Represented as Quad-Trees",
+      "slug": "logical-or-of-two-binary-grids-represented-as-quad-trees",
+      "problemName": "0558-logical-or-of-two-binary-grids-represented-as-quad-trees",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/logical-or-of-two-binary-grids-represented-as-quad-trees/",
+      "folderPath": "0558-logical-or-of-two-binary-grids-represented-as-quad-trees/",
+      "readmePath": "0558-logical-or-of-two-binary-grids-represented-as-quad-trees/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0558-logical-or-of-two-binary-grids-represented-as-quad-trees.cpp",
+          "path": "0558-logical-or-of-two-binary-grids-represented-as-quad-trees/0558-logical-or-of-two-binary-grids-represented-as-quad-trees.cpp",
+          "sha": "18bc7e33f66c6d37dcffb834f30117967c247bcd",
+          "lastSyncedAt": "2026-11-30T03:50:30.615Z"
+        }
+      ]
+    },
     {
       "frontendId": "654",
       "title": "Maximum Binary Tree",
