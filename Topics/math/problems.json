@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-11-30T03:49:03.523Z",
+  "updatedAt": "2026-11-30T03:51:00.802Z",
   "problems": [
     {
       "frontendId": "189",
@@ -104,6 +104,26 @@
           "path": "0342-power-of-four/0342-power-of-four.cpp",
           "sha": "3a82362eb15e7031a6cfde7db54b16cd0355a1aa",
           "lastSyncedAt": "2026-11-30T03:37:06.995Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "372",
+      "title": "Super Pow",
+      "slug": "super-pow",
+      "problemName": "0372-super-pow",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/super-pow/",
+      "folderPath": "0372-super-pow/",
+      "readmePath": "0372-super-pow/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0372-super-pow.cpp",
+          "path": "0372-super-pow/0372-super-pow.cpp",
+          "sha": "be0aafa63036c9fd390e8e953757f85a4ec9baa8",
+          "lastSyncedAt": "2026-11-30T03:51:00.802Z"
         }
       ]
     },
