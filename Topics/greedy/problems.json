@@ -5,7 +5,7 @@
     "name": "Greedy",
     "tagId": "17"
   },
-  "updatedAt": "2026-11-30T03:54:33.343Z",
+  "updatedAt": "2026-11-30T04:02:36.666Z",
   "problems": [
     {
       "frontendId": "11",
@@ -364,6 +364,26 @@
           "path": "1710-maximum-units-on-a-truck/1710-maximum-units-on-a-truck.cpp",
           "sha": "8776409b82cfee129239101a5fddc30c7c671036",
           "lastSyncedAt": "2026-11-30T03:34:14.580Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1736",
+      "title": "Latest Time by Replacing Hidden Digits",
+      "slug": "latest-time-by-replacing-hidden-digits",
+      "problemName": "1736-latest-time-by-replacing-hidden-digits",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/latest-time-by-replacing-hidden-digits/",
+      "folderPath": "1736-latest-time-by-replacing-hidden-digits/",
+      "readmePath": "1736-latest-time-by-replacing-hidden-digits/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1736-latest-time-by-replacing-hidden-digits.cpp",
+          "path": "1736-latest-time-by-replacing-hidden-digits/1736-latest-time-by-replacing-hidden-digits.cpp",
+          "sha": "679bd566c5602bf99c8cab3ac240b217c8ba485b",
+          "lastSyncedAt": "2026-11-30T04:02:36.666Z"
         }
       ]
     },
