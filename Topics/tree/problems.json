@@ -5,8 +5,28 @@
     "name": "Tree",
     "tagId": "20"
   },
-  "updatedAt": "2026-11-30T03:50:30.615Z",
+  "updatedAt": "2026-11-30T03:50:38.102Z",
   "problems": [
+    {
+      "frontendId": "427",
+      "title": "Construct Quad Tree",
+      "slug": "construct-quad-tree",
+      "problemName": "0427-construct-quad-tree",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/construct-quad-tree/",
+      "folderPath": "0427-construct-quad-tree/",
+      "readmePath": "0427-construct-quad-tree/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0427-construct-quad-tree.cpp",
+          "path": "0427-construct-quad-tree/0427-construct-quad-tree.cpp",
+          "sha": "4f6ea358e09b16836c27349bf6550b55049a579b",
+          "lastSyncedAt": "2026-11-30T03:50:38.102Z"
+        }
+      ]
+    },
     {
       "frontendId": "558",
       "title": "Logical OR of Two Binary Grids Represented as Quad-Trees",
