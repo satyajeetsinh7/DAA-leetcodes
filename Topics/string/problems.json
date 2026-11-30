@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-11-30T03:43:23.380Z",
+  "updatedAt": "2026-11-30T03:44:11.065Z",
   "problems": [
     {
       "frontendId": "125",
@@ -44,6 +44,26 @@
           "path": "0344-reverse-string/0344-reverse-string.cpp",
           "sha": "f86b1b2fae3720f5c9e25d14f869cde4f651d138",
           "lastSyncedAt": "2026-11-30T03:36:40.310Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "409",
+      "title": "Longest Palindrome",
+      "slug": "longest-palindrome",
+      "problemName": "0409-longest-palindrome",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/longest-palindrome/",
+      "folderPath": "0409-longest-palindrome/",
+      "readmePath": "0409-longest-palindrome/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0409-longest-palindrome.cpp",
+          "path": "0409-longest-palindrome/0409-longest-palindrome.cpp",
+          "sha": "aae26ee4a6648a61f5ac1663de3adbec6edf4946",
+          "lastSyncedAt": "2026-11-30T03:44:11.065Z"
         }
       ]
     },
