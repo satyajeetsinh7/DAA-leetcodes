@@ -5,8 +5,28 @@
     "name": "Radix Sort",
     "tagId": "61061"
   },
-  "updatedAt": "2026-11-30T03:46:44.025Z",
+  "updatedAt": "2026-11-30T03:49:32.919Z",
   "problems": [
+    {
+      "frontendId": "912",
+      "title": "Sort an Array",
+      "slug": "sort-an-array",
+      "problemName": "0912-sort-an-array",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/sort-an-array/",
+      "folderPath": "0912-sort-an-array/",
+      "readmePath": "0912-sort-an-array/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0912-sort-an-array.cpp",
+          "path": "0912-sort-an-array/0912-sort-an-array.cpp",
+          "sha": "410bd719ddcabad47964fe60c06ec6be09aa354c",
+          "lastSyncedAt": "2026-11-30T03:49:32.919Z"
+        }
+      ]
+    },
     {
       "frontendId": "2343",
       "title": "Query Kth Smallest Trimmed Number",
