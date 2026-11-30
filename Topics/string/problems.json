@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-11-30T03:39:47.146Z",
+  "updatedAt": "2026-11-30T03:40:06.012Z",
   "problems": [
     {
       "frontendId": "125",
@@ -164,6 +164,26 @@
           "path": "2697-lexicographically-smallest-palindrome/2697-lexicographically-smallest-palindrome.cpp",
           "sha": "4301bdf204eabfce7a54aca21c099a5ef77b5968",
           "lastSyncedAt": "2026-11-30T03:39:47.146Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2864",
+      "title": "Maximum Odd Binary Number",
+      "slug": "maximum-odd-binary-number",
+      "problemName": "2864-maximum-odd-binary-number",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-odd-binary-number/",
+      "folderPath": "2864-maximum-odd-binary-number/",
+      "readmePath": "2864-maximum-odd-binary-number/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2864-maximum-odd-binary-number.cpp",
+          "path": "2864-maximum-odd-binary-number/2864-maximum-odd-binary-number.cpp",
+          "sha": "9f819a37cc6a8ae6a1188a8f38f5ddf158d8ceeb",
+          "lastSyncedAt": "2026-11-30T03:40:06.012Z"
         }
       ]
     }
