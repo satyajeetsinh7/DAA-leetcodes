@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-11-30T03:34:42.145Z",
+  "updatedAt": "2026-11-30T03:35:17.623Z",
   "problems": [
     {
       "frontendId": "26",
@@ -64,6 +64,26 @@
           "path": "1710-maximum-units-on-a-truck/1710-maximum-units-on-a-truck.cpp",
           "sha": "8776409b82cfee129239101a5fddc30c7c671036",
           "lastSyncedAt": "2026-11-30T03:34:14.580Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2404",
+      "title": "Most Frequent Even Element",
+      "slug": "most-frequent-even-element",
+      "problemName": "2404-most-frequent-even-element",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/most-frequent-even-element/",
+      "folderPath": "2404-most-frequent-even-element/",
+      "readmePath": "2404-most-frequent-even-element/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2404-most-frequent-even-element.cpp",
+          "path": "2404-most-frequent-even-element/2404-most-frequent-even-element.cpp",
+          "sha": "cd212df1750bb2775d428f791d37a80d64d23d8f",
+          "lastSyncedAt": "2026-11-30T03:35:17.623Z"
         }
       ]
     }
