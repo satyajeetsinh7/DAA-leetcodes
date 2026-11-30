@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-11-30T03:36:56.178Z",
+  "updatedAt": "2026-11-30T03:37:01.301Z",
   "problems": [
     {
       "frontendId": "125",
@@ -104,6 +104,26 @@
           "path": "0709-to-lower-case/0709-to-lower-case.cpp",
           "sha": "2c698d5c7ae4235d24c169f51613f2f7bc19cb93",
           "lastSyncedAt": "2026-11-30T03:36:56.178Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1108",
+      "title": "Defanging an IP Address",
+      "slug": "defanging-an-ip-address",
+      "problemName": "1108-defanging-an-ip-address",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/defanging-an-ip-address/",
+      "folderPath": "1108-defanging-an-ip-address/",
+      "readmePath": "1108-defanging-an-ip-address/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1108-defanging-an-ip-address.cpp",
+          "path": "1108-defanging-an-ip-address/1108-defanging-an-ip-address.cpp",
+          "sha": "f3bb8418bd372cb25927784e67725d5619b9ab0f",
+          "lastSyncedAt": "2026-11-30T03:37:01.301Z"
         }
       ]
     }
