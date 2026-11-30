@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-11-30T03:43:54.084Z",
+  "updatedAt": "2026-11-30T03:44:23.755Z",
   "problems": [
     {
       "frontendId": "169",
@@ -244,6 +244,26 @@
           "path": "2706-buy-two-chocolates/2706-buy-two-chocolates.cpp",
           "sha": "3aa11b79d3ae0707b8a747d1fd3544490192bd27",
           "lastSyncedAt": "2026-11-30T03:39:56.664Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2996",
+      "title": "Smallest Missing Integer Greater Than Sequential Prefix Sum",
+      "slug": "smallest-missing-integer-greater-than-sequential-prefix-sum",
+      "problemName": "2996-smallest-missing-integer-greater-than-sequential-prefix-sum",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/smallest-missing-integer-greater-than-sequential-prefix-sum/",
+      "folderPath": "2996-smallest-missing-integer-greater-than-sequential-prefix-sum/",
+      "readmePath": "2996-smallest-missing-integer-greater-than-sequential-prefix-sum/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2996-smallest-missing-integer-greater-than-sequential-prefix-sum.cpp",
+          "path": "2996-smallest-missing-integer-greater-than-sequential-prefix-sum/2996-smallest-missing-integer-greater-than-sequential-prefix-sum.cpp",
+          "sha": "29464f5382f2304281bdb6309722c403f4a9cb13",
+          "lastSyncedAt": "2026-11-30T03:44:23.755Z"
         }
       ]
     },
