@@ -5,7 +5,7 @@
     "name": "Counting",
     "tagId": "61062"
   },
-  "updatedAt": "2026-11-30T03:34:52.341Z",
+  "updatedAt": "2026-11-30T03:35:17.623Z",
   "problems": [
     {
       "frontendId": "451",
@@ -24,6 +24,26 @@
           "path": "0451-sort-characters-by-frequency/0451-sort-characters-by-frequency.cpp",
           "sha": "7825d9c3662ca0c4106c0a1bc74be278129c0cd1",
           "lastSyncedAt": "2026-11-30T03:34:52.341Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2404",
+      "title": "Most Frequent Even Element",
+      "slug": "most-frequent-even-element",
+      "problemName": "2404-most-frequent-even-element",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/most-frequent-even-element/",
+      "folderPath": "2404-most-frequent-even-element/",
+      "readmePath": "2404-most-frequent-even-element/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2404-most-frequent-even-element.cpp",
+          "path": "2404-most-frequent-even-element/2404-most-frequent-even-element.cpp",
+          "sha": "cd212df1750bb2775d428f791d37a80d64d23d8f",
+          "lastSyncedAt": "2026-11-30T03:35:17.623Z"
         }
       ]
     }
