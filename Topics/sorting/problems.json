@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-11-30T03:47:08.342Z",
+  "updatedAt": "2026-11-30T03:47:52.245Z",
   "problems": [
     {
       "frontendId": "169",
@@ -204,6 +204,26 @@
           "path": "1710-maximum-units-on-a-truck/1710-maximum-units-on-a-truck.cpp",
           "sha": "8776409b82cfee129239101a5fddc30c7c671036",
           "lastSyncedAt": "2026-11-30T03:34:14.580Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1738",
+      "title": "Find Kth Largest XOR Coordinate Value",
+      "slug": "find-kth-largest-xor-coordinate-value",
+      "problemName": "1738-find-kth-largest-xor-coordinate-value",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/find-kth-largest-xor-coordinate-value/",
+      "folderPath": "1738-find-kth-largest-xor-coordinate-value/",
+      "readmePath": "1738-find-kth-largest-xor-coordinate-value/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1738-find-kth-largest-xor-coordinate-value.cpp",
+          "path": "1738-find-kth-largest-xor-coordinate-value/1738-find-kth-largest-xor-coordinate-value.cpp",
+          "sha": "13be4cf0bdebff4fe2de02bb0d33fdb6afeeb461",
+          "lastSyncedAt": "2026-11-30T03:47:52.245Z"
         }
       ]
     },
