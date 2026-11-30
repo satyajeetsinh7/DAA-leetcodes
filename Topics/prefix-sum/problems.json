@@ -5,7 +5,7 @@
     "name": "Prefix Sum",
     "tagId": "61068"
   },
-  "updatedAt": "2026-11-30T03:44:50.427Z",
+  "updatedAt": "2026-11-30T03:45:14.334Z",
   "problems": [
     {
       "frontendId": "1480",
@@ -24,6 +24,26 @@
           "path": "1480-running-sum-of-1d-array/1480-running-sum-of-1d-array.cpp",
           "sha": "058c332814b71a3f832929bc3160ea487dd992ee",
           "lastSyncedAt": "2026-11-30T03:36:12.949Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3719",
+      "title": "Longest Balanced Subarray I",
+      "slug": "longest-balanced-subarray-i",
+      "problemName": "3719-longest-balanced-subarray-i",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/longest-balanced-subarray-i/",
+      "folderPath": "3719-longest-balanced-subarray-i/",
+      "readmePath": "3719-longest-balanced-subarray-i/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3719-longest-balanced-subarray-i.cpp",
+          "path": "3719-longest-balanced-subarray-i/3719-longest-balanced-subarray-i.cpp",
+          "sha": "b71f0950499bc94dee9224b79e83d5d9b48338d3",
+          "lastSyncedAt": "2026-11-30T03:45:14.334Z"
         }
       ]
     },
