@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-11-30T03:49:03.523Z",
+  "updatedAt": "2026-11-30T03:49:16.089Z",
   "problems": [
     {
       "frontendId": "1",
@@ -264,6 +264,26 @@
           "path": "0860-lemonade-change/0860-lemonade-change.cpp",
           "sha": "623b6decc8bbb4ca7110f88600bdcdd5d9d2b0dd",
           "lastSyncedAt": "2026-11-30T03:43:15.257Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "918",
+      "title": "Maximum Sum Circular Subarray",
+      "slug": "maximum-sum-circular-subarray",
+      "problemName": "0918-maximum-sum-circular-subarray",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-sum-circular-subarray/",
+      "folderPath": "0918-maximum-sum-circular-subarray/",
+      "readmePath": "0918-maximum-sum-circular-subarray/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0918-maximum-sum-circular-subarray.cpp",
+          "path": "0918-maximum-sum-circular-subarray/0918-maximum-sum-circular-subarray.cpp",
+          "sha": "1aee13e9a768822c5922e0d40875be6b947d5806",
+          "lastSyncedAt": "2026-11-30T03:49:16.089Z"
         }
       ]
     },
