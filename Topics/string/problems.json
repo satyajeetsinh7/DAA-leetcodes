@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-11-30T03:54:52.138Z",
+  "updatedAt": "2026-11-30T04:02:36.666Z",
   "problems": [
     {
       "frontendId": "14",
@@ -264,6 +264,26 @@
           "path": "1221-split-a-string-in-balanced-strings/1221-split-a-string-in-balanced-strings.cpp",
           "sha": "1e06cfb862395bf385db40f208c48da02ec5206c",
           "lastSyncedAt": "2026-11-30T03:38:52.039Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1736",
+      "title": "Latest Time by Replacing Hidden Digits",
+      "slug": "latest-time-by-replacing-hidden-digits",
+      "problemName": "1736-latest-time-by-replacing-hidden-digits",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/latest-time-by-replacing-hidden-digits/",
+      "folderPath": "1736-latest-time-by-replacing-hidden-digits/",
+      "readmePath": "1736-latest-time-by-replacing-hidden-digits/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1736-latest-time-by-replacing-hidden-digits.cpp",
+          "path": "1736-latest-time-by-replacing-hidden-digits/1736-latest-time-by-replacing-hidden-digits.cpp",
+          "sha": "679bd566c5602bf99c8cab3ac240b217c8ba485b",
+          "lastSyncedAt": "2026-11-30T04:02:36.666Z"
         }
       ]
     },
