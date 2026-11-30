@@ -5,8 +5,28 @@
     "name": "Quickselect",
     "tagId": "61069"
   },
-  "updatedAt": "2026-11-30T03:47:52.245Z",
+  "updatedAt": "2026-11-30T03:48:37.165Z",
   "problems": [
+    {
+      "frontendId": "973",
+      "title": "K Closest Points to Origin",
+      "slug": "k-closest-points-to-origin",
+      "problemName": "0973-k-closest-points-to-origin",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/k-closest-points-to-origin/",
+      "folderPath": "0973-k-closest-points-to-origin/",
+      "readmePath": "0973-k-closest-points-to-origin/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0973-k-closest-points-to-origin.cpp",
+          "path": "0973-k-closest-points-to-origin/0973-k-closest-points-to-origin.cpp",
+          "sha": "95626da7aaadc9e175e34c4a2fc6ba7bd71097f4",
+          "lastSyncedAt": "2026-11-30T03:48:37.165Z"
+        }
+      ]
+    },
     {
       "frontendId": "1738",
       "title": "Find Kth Largest XOR Coordinate Value",
